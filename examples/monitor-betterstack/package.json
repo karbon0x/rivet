@@ -2,8 +2,8 @@
 	"name": "monitor-betterstack",
 	"packageManager": "yarn@4.6.0",
 	"dependencies": {
-		"@hono/node-server": "^1.8.2",
-		"hono": "^4.7.2"
+		"@hono/node-server": "^1.19.13",
+		"hono": "^4.12.12"
 	},
 	"devDependencies": {
 		"@rivet-gg/api": "^24.6.2",
