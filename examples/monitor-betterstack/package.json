@@ -3,7 +3,7 @@
 	"packageManager": "yarn@4.6.0",
 	"dependencies": {
 		"@hono/node-server": "^1.8.2",
-		"hono": "^4.7.2"
+		"hono": "^4.12.21"
 	},
 	"devDependencies": {
 		"@rivet-gg/api": "^24.6.2",
